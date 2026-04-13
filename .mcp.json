@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "dynamics365": {
+      "command": "npx",
+      "args": ["-y", "mcp-dynamics365-server"],
+      "env": {
+        "D365_URL": "https://bizapp.crm.dynamics.com",
+        "CLIENT_ID": "09484dcf-b731-430d-b5f1-0f5a3c2973a5",
+        "CLIENT_SECRET": "09484dcf-b731-430d-b5f1-0f5a3c2973a5",
+        "TENANT_ID": "9471ca37-67dc-4649-96e8-3d5f46209045"
+      }
+    }
+  }
+}
